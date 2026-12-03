@@ -1,16 +1,38 @@
-# React + Vite
+# Scrum it - Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern task management interface built with React and Vite. This is the frontend client for the Scrum It platform, connected to a secure Spring Boot API.
 
-Currently, two official plugins are available:
+## Tech Stack
+- React 19
+- Vite  
+- Tailwind CSS (V4)
+- Axios
+- React Router DOM
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features 
+- User authentication (Login with JWT)
+- Protected routes
+- Full CRUD for tasks 
+- Modern, responsive UI with tailwind CSS
+- Seamless state updates without page reloads
 
-## React Compiler
+## How to run locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Clone the repository:
+```bash
+git clone https://github.com/NicolasMZF/scrum-it-frontend.git
+```
+2. Install dependencies, this command will install all required packages specified in the package.json file.
+```
+npm install
+```
+3. Start the development server
+```
+npm run dev
+```
+Note: Make sure the Spring Boot backend is running on http://localhost:8080 for the frontend to work properly
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# About Me
+I'm **Nicolas Steven Martinez**.
+[Linkedin](https://www.linkedin.com/in/nicolas-steven-martinez-3b7490299) |
+[GitHub](https://github.com/NicolasMZF)
